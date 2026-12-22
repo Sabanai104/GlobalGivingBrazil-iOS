@@ -27,11 +27,25 @@
 		E612218B30D6E53800454B83 /* GlobalGivingBrazil.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GlobalGivingBrazil.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E612219830D6E53800454B83 /* GlobalGivingBrazilTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GlobalGivingBrazilTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E61221A230D6E53800454B83 /* GlobalGivingBrazilUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GlobalGivingBrazilUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6C0F16A30D8000000A1B2C3 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = App.xcconfig; path = Config/App.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E6EB08DF30D724A5006E1B7A /* Exceptions for "GlobalGivingBrazil" folder in "GlobalGivingBrazil" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E612218A30D6E53800454B83 /* GlobalGivingBrazil */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		E612218D30D6E53800454B83 /* GlobalGivingBrazil */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E6EB08DF30D724A5006E1B7A /* Exceptions for "GlobalGivingBrazil" folder in "GlobalGivingBrazil" target */,
+			);
 			path = GlobalGivingBrazil;
 			sourceTree = "<group>";
 		};
@@ -75,6 +89,7 @@
 		E612218230D6E53800454B83 = {
 			isa = PBXGroup;
 			children = (
+				E6C0F16A30D8000000A1B2C3 /* App.xcconfig */,
 				E612218D30D6E53800454B83 /* GlobalGivingBrazil */,
 				E612219B30D6E53800454B83 /* GlobalGivingBrazilTests */,
 				E61221A530D6E53800454B83 /* GlobalGivingBrazilUITests */,
@@ -387,6 +402,7 @@
 		};
 		E61221AD30D6E53800454B83 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = E6C0F16A30D8000000A1B2C3 /* App.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -398,6 +414,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GlobalGivingBrazil/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -431,6 +448,7 @@
 		};
 		E61221AE30D6E53800454B83 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = E6C0F16A30D8000000A1B2C3 /* App.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -442,6 +460,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GlobalGivingBrazil/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;

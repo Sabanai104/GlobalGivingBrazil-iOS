@@ -1,0 +1,3 @@
+// Configuração base do target do app.
+// O include é opcional para o projeto compilar sem os segredos; nesse caso a chave fica vazia.
+#include? "Secrets.xcconfig"
