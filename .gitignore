@@ -10,3 +10,6 @@ build/
 
 # Segredos locais
 Config/Secrets.xcconfig
+
+# Instruções locais do Claude Code
+CLAUDE.md
