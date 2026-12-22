@@ -219,36 +219,6 @@ extension HomeHeroView {
     }
 }
 
-/// Faixa de brilho que atravessa o fundo do skeleton da esquerda para a direita.
-private struct SkeletonShine: View {
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @State private var isAnimating = false
-
-    var body: some View {
-        // Com Reduzir Movimento ligado, a faixa fica parada no centro, como no design.
-        // 0.75 da largura é o suficiente para ela sair inteira da tela.
-        let offset = reduceMotion ? 0 : (isAnimating ? 0.75 : -0.75)
-
-        LinearGradient(
-            stops: [
-                .init(color: .white.opacity(0), location: 0.37),
-                .init(color: .white.opacity(0.35), location: 0.5),
-                .init(color: .white.opacity(0), location: 0.63)
-            ],
-            startPoint: UnitPoint(x: -0.08, y: 0.43),
-            endPoint: UnitPoint(x: 1.08, y: 0.57)
-        )
-        .visualEffect { content, proxy in
-            content.offset(x: proxy.size.width * offset)
-        }
-        .animation(
-            reduceMotion ? nil : .linear(duration: 1.6).repeatForever(autoreverses: false),
-            value: isAnimating
-        )
-        .onAppear { isAnimating = true }
-    }
-}
-
 struct HomeCategoryChips: View {
     let chips: [Home.SelectCategory.ViewModel.Chip]
     let select: (String) -> Void

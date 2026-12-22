@@ -63,11 +63,11 @@ struct HomeView: View {
             }
             .padding(.top, -22)
 
-            HomeFeaturedSection(projects: content.featuredProjects, route: route)
+            HomeFeaturedFactory.make(route: route)
             HomeImpactSection(stats: content.stats)
             HomeStepsSection(steps: content.steps)
             HomeDisastersSection(main: content.mainDisaster, others: content.disasters, route: route)
-            HomeNearlyFundedSection(projects: content.nearlyFundedProjects, route: route)
+            HomeNearlyFundedSectionView(projects: content.nearlyFundedProjects, route: route)
             HomeNewsSection(articles: content.articles, route: route)
             HomeGiftCardBanner(route: route)
                 .padding(.top, 16)

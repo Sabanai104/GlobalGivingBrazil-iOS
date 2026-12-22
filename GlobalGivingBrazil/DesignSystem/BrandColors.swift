@@ -34,6 +34,10 @@ extension Color {
     static let skeletonSilver = Color(hex: 0xB9C3CC)
     static let skeletonSilverLight = Color(hex: 0xCDD5DB)
     static let skeletonSilverDark = Color(hex: 0xAEB9C3)
+    /// Blocos de imagem do skeleton.
+    static let skeletonBlock = Color(hex: 0xC9D0D6)
+    /// Linhas de texto do skeleton sobre fundo claro.
+    static let skeletonLine = Color(hex: 0xE3E7EA)
 
     private init(hex: UInt32) {
         self.init(
